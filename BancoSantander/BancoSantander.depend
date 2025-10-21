@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1757205509 source:c:\users\carlo\onedrive\escritorio\clases c++ curso\workspaces\bancosantander\bancosantander\sources\pbancosantander.cpp
+	<iostream>
+	<locale.h>
+	<cctype>
+	<string>
+
